@@ -8,13 +8,21 @@ This guide will help you set up a development environment for Video Downloader a
 
 ### System Requirements
 
-#### Linux Development Environment
+#### Linux Development Environment (Primary)
 - **OS**: Linux distribution (Ubuntu 22.04+, Fedora 38+, Arch Linux)
 - **Desktop**: GNOME 42+ recommended (for native testing)
 - **Python**: Python 3.10 or newer
 - **Git**: Version control system
 
+#### macOS Development Environment (Experimental)
+- **OS**: macOS 11+ (Big Sur or newer)
+- **Package Manager**: Homebrew or MacPorts
+- **Python**: Python 3.10 or newer
+- **Xcode**: Command Line Tools
+
 #### Required Development Tools
+
+##### Linux Distributions
 ```bash
 # Ubuntu/Debian
 sudo apt install build-essential git python3-dev python3-pip meson ninja-build
@@ -30,6 +38,33 @@ sudo dnf install python3-gobject gtk4-devel libadwaita-devel
 sudo pacman -S base-devel git python python-pip meson ninja
 sudo pacman -S gettext appstream librsvg
 sudo pacman -S python-gobject gtk4 libadwaita
+```
+
+##### macOS (via Homebrew)
+```bash
+# Install Homebrew (if not already installed)
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# Install core dependencies
+brew install python3 git meson ninja pkg-config gettext
+brew install gtk4 libadwaita gobject-introspection
+brew install pygobject3 gtk+3 
+brew install ffmpeg yt-dlp
+
+# Install Python dependencies
+pip3 install --user pygobject pyxattr yt-dlp[default]
+```
+
+##### macOS (via MacPorts)
+```bash
+# Install MacPorts dependencies
+sudo port install python310 git meson ninja pkgconfig gettext
+sudo port install gtk4 libadwaita +universal
+sudo port install py310-gobject3 +universal
+sudo port install ffmpeg yt-dlp
+
+# Install Python dependencies
+pip3 install --user pygobject pyxattr yt-dlp[default]
 ```
 
 ### Development Dependencies
@@ -89,6 +124,8 @@ meson install -C builddir
 ### 4. Development Workflow
 
 #### Running from Source
+
+##### Linux
 ```bash
 # Set up Python path
 export PYTHONPATH=$PWD/src:$PYTHONPATH
@@ -97,6 +134,22 @@ export PYTHONPATH=$PWD/src:$PYTHONPATH
 python3 -m video_downloader.main
 
 # Or run with debug logging
+G_MESSAGES_DEBUG=all python3 -m video_downloader.main
+```
+
+##### macOS
+```bash
+# Set up Python path and environment
+export PYTHONPATH=$PWD/src:$PYTHONPATH
+
+# Set up GTK/GI environment (Homebrew)
+export PKG_CONFIG_PATH="/opt/homebrew/lib/pkgconfig:$PKG_CONFIG_PATH"
+export GI_TYPELIB_PATH="/opt/homebrew/lib/girepository-1.0:$GI_TYPELIB_PATH"
+
+# Run the application
+python3 -m video_downloader.main
+
+# For debugging (macOS uses different logging)
 G_MESSAGES_DEBUG=all python3 -m video_downloader.main
 ```
 
@@ -228,6 +281,47 @@ export GSETTINGS_SCHEMA_DIR=$PWD/builddir/data
 
 # Missing icons
 export XDG_DATA_DIRS=$PWD/builddir/data:$XDG_DATA_DIRS
+```
+
+#### macOS-Specific Issues
+
+##### PyGObject Import Errors
+```bash
+# Install pygobject with proper flags
+pip3 install --user --no-cache-dir pygobject
+
+# Set up environment for Homebrew
+export PKG_CONFIG_PATH="/opt/homebrew/lib/pkgconfig"
+export GI_TYPELIB_PATH="/opt/homebrew/lib/girepository-1.0"
+
+# For Apple Silicon Macs
+arch -arm64 pip3 install --user pygobject
+```
+
+##### GTK Theme Issues
+```bash
+# Force GTK theme (macOS doesn't have native themes)
+export GTK_THEME=Adwaita
+
+# Set up icon theme path
+export GTK_DATA_PREFIX="/opt/homebrew"
+```
+
+##### Missing libadwaita
+```bash
+# Ensure libadwaita is properly installed
+brew reinstall libadwaita
+brew link --overwrite libadwaita
+
+# Verify installation
+pkg-config --modversion libadwaita-1
+```
+
+##### Font Rendering Issues
+```bash
+# Set up font configuration
+export FONTCONFIG_PATH="/opt/homebrew/etc/fonts"
+export FONTCONFIG_FILE="/opt/homebrew/etc/fonts/fonts.conf"
 ```
 
 ## 🔄 Development Workflow

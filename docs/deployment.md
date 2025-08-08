@@ -289,23 +289,65 @@ msgmerge --update po/de.po po/video-downloader.pot
 - **Security Updates**: Immediate for critical vulnerabilities
 - **Feature Releases**: Quarterly stable releases
 
+## 🍎 macOS DMG Package (Experimental)
+
+### Configuration: `macos/build-dmg.sh`
+
+DMG packaging provides a native macOS installation experience for users.
+
+#### Prerequisites
+```bash
+# Install dependencies via Homebrew
+brew install python3 git meson ninja pkg-config gettext
+brew install gtk4 libadwaita gobject-introspection
+brew install pygobject3 gtk+3 ffmpeg yt-dlp librsvg
+```
+
+#### Build Process
+```bash
+# Create DMG package
+./macos/build-dmg.sh
+
+# Quick development build
+./macos/build-simple.sh
+```
+
+#### App Bundle Structure
+```
+VideoDownloader.app/
+├── Contents/
+│   ├── Info.plist              # App metadata
+│   ├── MacOS/VideoDownloader   # Launcher script
+│   ├── Resources/              # Application files
+│   │   ├── bin/               # Executable
+│   │   ├── share/             # Resources, schemas
+│   │   └── lib/               # Python dependencies
+│   └── Frameworks/            # (Future: bundled libraries)
+```
+
+#### Distribution
+- **DMG File**: Drag-and-drop installer
+- **Code Signing**: Optional for trusted distribution
+- **Notarization**: Required for Gatekeeper bypass
+
 ## 🧪 Testing & Quality Assurance
 
 ### Platform Testing
 
 #### Supported Platforms
-- **GNOME**: Primary desktop environment
-- **KDE Plasma**: Secondary support
-- **XFCE/MATE**: Community testing
-- **Ubuntu/Fedora/Arch**: Primary distributions
+- **GNOME**: Primary desktop environment (Linux)
+- **KDE Plasma**: Secondary support (Linux)
+- **XFCE/MATE**: Community testing (Linux)
+- **macOS**: Experimental DMG packaging
 
 #### Test Matrix
-| Platform | Flatpak | Snap | Native Package |
-|----------|---------|------|----------------|
-| Ubuntu 22.04+ | ✅ | ✅ | ➖ |
-| Fedora 38+ | ✅ | ✅ | ✅ |
-| Arch Linux | ✅ | ✅ | ✅ (AUR) |
-| openSUSE | ✅ | ✅ | ➖ |
+| Platform | Flatpak | Snap | Native Package | DMG |
+|----------|---------|------|----------------|-----|
+| Ubuntu 22.04+ | ✅ | ✅ | ➖ | ➖ |
+| Fedora 38+ | ✅ | ✅ | ✅ | ➖ |
+| Arch Linux | ✅ | ✅ | ✅ (AUR) | ➖ |
+| openSUSE | ✅ | ✅ | ➖ | ➖ |
+| macOS 11+ | ➖ | ➖ | ✅ (Homebrew) | ✅ (Experimental) |
 
 ### Automated Testing
 

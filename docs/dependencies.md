@@ -297,6 +297,34 @@ ffmpeg
 python base-devel meson ninja gettext appstream librsvg
 ```
 
+#### macOS (Homebrew)
+```bash
+# Runtime dependencies
+python3 pygobject3 gtk4 libadwaita
+yt-dlp ffmpeg
+
+# Build dependencies  
+meson ninja pkg-config gettext
+gobject-introspection
+
+# Python packages
+pip3 install --user pyxattr mutagen pycryptodomex websockets brotli
+```
+
+#### macOS (MacPorts)
+```bash
+# Runtime dependencies
+python310 py310-gobject3 gtk4 +universal libadwaita +universal
+yt-dlp ffmpeg
+
+# Build dependencies
+meson ninja pkgconfig gettext
+gobject-introspection +universal
+
+# Python packages
+pip3 install --user pyxattr mutagen pycryptodomex websockets brotli
+```
+
 ## 🔍 Dependency Analysis
 
 ### License Compatibility
@@ -344,6 +372,47 @@ python base-devel meson ninja gettext appstream librsvg
 - **Process Isolation**: Separate download process
 - **Cleanup**: Automatic temporary file removal
 - **Caching**: Metadata and thumbnail caching
+
+### Platform-Specific Considerations
+
+#### Linux (Primary Platform)
+- **Native Integration**: Full GNOME/GTK ecosystem support
+- **Package Management**: System package managers handle dependencies
+- **Performance**: Optimal performance and resource usage
+- **Stability**: Most tested and stable platform
+
+#### macOS (Experimental Support)
+- **Installation Complexity**: Requires Homebrew or MacPorts setup
+- **Theme Limitations**: Limited native theme integration
+- **Performance**: May have higher resource usage due to compatibility layers
+- **Known Issues**:
+  - Font rendering may differ from native macOS apps
+  - Some GTK widgets may not follow macOS conventions
+  - Requires manual environment variable setup
+
+##### macOS Environment Setup
+```bash
+# Create a startup script for consistent environment
+cat > ~/bin/video-downloader-macos.sh << 'EOF'
+#!/bin/bash
+export PKG_CONFIG_PATH="/opt/homebrew/lib/pkgconfig:$PKG_CONFIG_PATH"
+export GI_TYPELIB_PATH="/opt/homebrew/lib/girepository-1.0:$GI_TYPELIB_PATH"
+export GTK_THEME=Adwaita
+export GTK_DATA_PREFIX="/opt/homebrew"
+export PYTHONPATH="$PWD/src:$PYTHONPATH"
+
+cd /path/to/video-downloader
+python3 -m video_downloader.main "$@"
+EOF
+
+chmod +x ~/bin/video-downloader-macos.sh
+```
+
+##### macOS Limitations
+- **No Sandboxing**: No Flatpak/Snap equivalent sandboxing
+- **Manual Updates**: Dependencies must be updated manually
+- **Integration**: Limited system integration compared to Linux
+- **Testing**: Less extensively tested than Linux platforms
 
 ## 🔄 Dependency Monitoring
 

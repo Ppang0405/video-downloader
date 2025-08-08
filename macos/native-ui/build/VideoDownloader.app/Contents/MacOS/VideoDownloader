@@ -1,0 +1,18 @@
+#!/bin/bash
+# Video Downloader Native macOS Launcher
+
+# Get bundle directory
+BUNDLE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+RESOURCES_DIR="$BUNDLE_DIR/Resources"
+
+# Set up Python path
+export PYTHONPATH="$RESOURCES_DIR:$PYTHONPATH"
+
+# Set up environment for native libraries
+export DYLD_LIBRARY_PATH="/opt/homebrew/lib:$DYLD_LIBRARY_PATH"
+
+# Change to a writable directory
+cd "$HOME"
+
+# Run the native app
+exec "$RESOURCES_DIR/python/bin/python" "$RESOURCES_DIR/main.py" "$@"

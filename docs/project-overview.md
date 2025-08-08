@@ -52,9 +52,10 @@ Video Downloader is a modern, user-friendly desktop application that provides a 
 - **License**: GNU GPL v3+
 
 ### Distribution Reach
-- **Primary**: Flathub (Flatpak)
-- **Secondary**: Snap Store, Fedora repos, Arch AUR
-- **Platforms**: Linux desktop environments (GNOME, KDE, etc.)
+- **Primary**: Flathub (Flatpak) - Linux
+- **Secondary**: Snap Store, Fedora repos, Arch AUR - Linux
+- **Experimental**: macOS via Homebrew/MacPorts (development builds)
+- **Platforms**: Linux desktop environments (GNOME, KDE, etc.), macOS 11+
 
 ## 🎨 Design Philosophy
 

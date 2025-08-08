@@ -19,14 +19,19 @@ This directory contains comprehensive documentation for the Video Downloader pro
 - **[Process Architecture](process-architecture.md)** - Multi-process communication design
 - **[UI Design](ui-design.md)** - User interface structure and patterns
 - **[Dependencies](dependencies.md)** - External libraries and tools
+- **[macOS Packaging](macos-packaging.md)** - DMG creation and distribution
 
 ## 🎯 Quick Start
 
 For developers new to the project:
 1. Read [Project Overview](project-overview.md) for context
-2. Follow [Development Guide](development-guide.md) for setup
+2. Follow [Development Guide](development-guide.md) for setup (Linux/macOS)
 3. Study [Architecture](architecture.md) to understand the design
 4. Explore [Component Analysis](component-analysis.md) for code details
+
+### Platform Support
+- **Linux**: Full native support (primary platform)
+- **macOS**: Experimental support via Homebrew/MacPorts
 
 ## 📝 Documentation Status
 

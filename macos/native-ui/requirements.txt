@@ -1,0 +1,6 @@
+# Native macOS UI Requirements
+pyobjc>=10.0
+pyobjc-framework-Cocoa>=10.0
+pyobjc-framework-WebKit>=10.0
+yt-dlp>=2023.7.6
+ffmpeg-python>=0.2.0

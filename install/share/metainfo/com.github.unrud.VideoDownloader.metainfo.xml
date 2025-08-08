@@ -1,0 +1,1246 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component type="desktop-application">
+  <!-- Copyright (C) 2019-2025 Unrud <unrud@outlook.com> -->
+  <id>com.github.unrud.VideoDownloader</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Video Downloader</name>
+  <name xml:lang="zh-Hant-TW">影片下載器</name>
+  <name xml:lang="zh-Hans-CN">Video Downloader</name>
+  <name xml:lang="uz-Latn">Video Yuklab oluvchi</name>
+  <name xml:lang="uk">Завантажувач відео</name>
+  <name xml:lang="tr">Video İndirici</name>
+  <name xml:lang="ta">வீடியோ பதிவிறக்கம்</name>
+  <name xml:lang="sv">Video Downloader</name>
+  <name xml:lang="sk">Video Downloader</name>
+  <name xml:lang="ru">Загрузчик видео</name>
+  <name xml:lang="ro">Video Downloader</name>
+  <name xml:lang="pt-BR">Video Downloader</name>
+  <name xml:lang="pt">Video Downloader</name>
+  <name xml:lang="pl">Video Downloader</name>
+  <name xml:lang="nl">Video­downloader</name>
+  <name xml:lang="nb-NO">Videonedlaster</name>
+  <name xml:lang="ko">비디오 다운로더</name>
+  <name xml:lang="ja">Video Downloader</name>
+  <name xml:lang="it">Video Downloader</name>
+  <name xml:lang="id">Pengunduh Video</name>
+  <name xml:lang="hu">Videóletöltő</name>
+  <name xml:lang="hr">Preuzimanje videa</name>
+  <name xml:lang="hi">वीडियो डाउनलोडर</name>
+  <name xml:lang="he">מוריד הסרטונים</name>
+  <name xml:lang="fr">Téléchargeur de vidéos</name>
+  <name xml:lang="fi">Video Downloader</name>
+  <name xml:lang="fa">Video Downloader</name>
+  <name xml:lang="eu">Bideo Deskargatzailea</name>
+  <name xml:lang="et">Videote allalaadija</name>
+  <name xml:lang="es">Descargador de vídeo</name>
+  <name xml:lang="el">Video Downloader</name>
+  <name xml:lang="de">Video Downloader</name>
+  <name xml:lang="cs">Video Downloader</name>
+  <name xml:lang="ckb">دابەزێنەری ڤیدیۆ</name>
+  <name xml:lang="ca">Descarregador de vídeo</name>
+  <name xml:lang="be-Cyrl">Video Downloader</name>
+  <name xml:lang="ar">Video Downloader</name>
+  <summary>Download web videos</summary>
+  <summary xml:lang="zh-Hant-TW">下載網路影片</summary>
+  <summary xml:lang="zh-Hans-CN">下载网站上的视频</summary>
+  <summary xml:lang="uz-Latn">Veb-videolarni yuklab olish</summary>
+  <summary xml:lang="uk">Завантажуйте відео із сайтів</summary>
+  <summary xml:lang="tr">İnternet sitelerinden video indirin</summary>
+  <summary xml:lang="ta">வலை வீடியோக்களைப் பதிவிறக்கவும்</summary>
+  <summary xml:lang="sv">Ladda ner webbvideor</summary>
+  <summary xml:lang="sk">Stiahnuť webové videá</summary>
+  <summary xml:lang="ru">Позволяет скачать видео из интернета</summary>
+  <summary xml:lang="ro">Descărcare video-uri web</summary>
+  <summary xml:lang="pt-BR">Baixar vídeos da web</summary>
+  <summary xml:lang="pt">Transferir vídeos da Web</summary>
+  <summary xml:lang="pl">Pobierz filmy z internetu</summary>
+  <summary xml:lang="nl">Download web­video's</summary>
+  <summary xml:lang="nb-NO">Last ned nettvideoer</summary>
+  <summary xml:lang="ja">Web 動画をダウンロードします</summary>
+  <summary xml:lang="it">Scarica video dal web</summary>
+  <summary xml:lang="id">Unduh video web</summary>
+  <summary xml:lang="hu">Videók letöltése a YouTube és más webhelyről</summary>
+  <summary xml:lang="hr">Preuzmi web videa</summary>
+  <summary xml:lang="hi">वेब वीडियो डाउनलोड करें</summary>
+  <summary xml:lang="fr">Téléchargez des vidéos à partir de sites web</summary>
+  <summary xml:lang="fi">Lataa videoita verkosta</summary>
+  <summary xml:lang="eu">Webguneetako bideoak deskargatu</summary>
+  <summary xml:lang="et">Laadi alla veebivideoid</summary>
+  <summary xml:lang="es">Descargar vídeos de Internet</summary>
+  <summary xml:lang="el">Λήψη βίντεο από το διαδίκτυο</summary>
+  <summary xml:lang="de">Webvideos herunterladen</summary>
+  <summary xml:lang="cs">Stahování videí z webu</summary>
+  <summary xml:lang="ca">Descarrega vídeos de la web</summary>
+  <summary xml:lang="be-Cyrl">Спампуйце відэа з вэб-сайтаў</summary>
+  <summary xml:lang="ar">تنزيل مقاطع فيديو من الويب</summary>
+  <description>
+    <p>
+      Download videos from websites with an easy-to-use interface.
+      Provides the following features:
+    </p>
+    <p xml:lang="zh-Hant-TW">以簡單易用的介面從網站下載影片。提供以下功能：</p>
+    <p xml:lang="zh-Hans-CN">以简单易用的界面从网站下载视频。提供以下特性：</p>
+    <p xml:lang="uz-Latn">Foydalanish uchun oson boʻlgan interfeys orqali saytlardan video yuklab oladi. Quyidagi imkoniyatlarni taqdim etadi:</p>
+    <p xml:lang="uk">Завантажуйте відео з вебсайтів із простим у використанні інтерфейсом. Надає такі функції:</p>
+    <p xml:lang="tr">Kullanımı kolay bir arayüz ile web sitelerinden video indirin. Aşağıdaki özellikleri sağlar:</p>
+    <p xml:lang="ta">பயன்படுத்த எளிதான இடைமுகத்துடன் வலைத்தளங்களிலிருந்து வீடியோக்களைப் பதிவிறக்கவும். பின்வரும் அம்சங்களை வழங்குகிறது:</p>
+    <p xml:lang="sv">Ladda ner videoklipp från webbplatser, med ett lättanvänt gränssnitt. Innehåller följande funktioner:</p>
+    <p xml:lang="sk">Sťahovanie videí zo stránok s jednoduchým rozhraním s nasledujúcimi vlastnosťami:</p>
+    <p xml:lang="ru">Загружает видео с сайтов при помощи легкого в использовании интерфейса. Предоставляет следующие возможности:</p>
+    <p xml:lang="ro">Descărcați videoclipuri de pe site-uri web cu o interfață ușor de utilizat. Oferă următoarele caracteristici:</p>
+    <p xml:lang="pt-BR">Baixar vídeos de sites com uma intertace fácil de usar. Contém as seguintes funcionalidades:</p>
+    <p xml:lang="pt">Transfira vídeos dos sites da Web com uma interface fácil de utilizar. Contém as seguintes funcionalidades:</p>
+    <p xml:lang="pl">Pobieraj filmy ze stron internetowych z łatwym w użytkowaniu interfejsie. Oferuje następujące funkcje:</p>
+    <p xml:lang="nl">Download video's van websites via een gemakkelijk te gebruiken interface. Bevat de volgende functies:</p>
+    <p xml:lang="nb-NO">Last ned videoer med et lettfattelig brukergrensesnitt. Du kan gjøre bruk av følgende:</p>
+    <p xml:lang="ko">간편한 인터페이스로 웹사이트들에서 동영상을 다운받을 수 있습니다. 다음과 같은 기능들을 제공합니다:</p>
+    <p xml:lang="ja">使いやすいインターフェースでウェブサイトから動画をダウンロードします。以下の機能があります:</p>
+    <p xml:lang="it">Scarica video da siti Web con un'interfaccia facile da usare. Fornisce leseguenti caratteristiche:</p>
+    <p xml:lang="id">Unduh video dari situs web dengan antarmuka yang mudah digunakan. Menyediakan fitur berikut:</p>
+    <p xml:lang="hu">Töltsön le videókat weboldalakról egy könnyen használható kezelőfelülettel. Jellemzők:</p>
+    <p xml:lang="hr">Preuzimanje videa s web-stranica s jednostavnim sučeljem. Sadrži sljedeće značajke:</p>
+    <p xml:lang="hi">उपयोग में आसान इंटरफ़ेस वाली वेबसाइटों से वीडियो डाउनलोड करें। निम्नलिखित सुविधाएं प्रदान करता है:</p>
+    <p xml:lang="he">הורדת סרטונים ממגוון אתרים, עם ממשק פשוט לשימוש שמאפשר:</p>
+    <p xml:lang="fr">Téléchargez des vidéos à partir de sites internet grâce à une interface simple à utiliser. L’application propose les fonctions suivantes :</p>
+    <p xml:lang="fi">Lataa videoita verkkosivustoilta helppokäyttöisellä käyttöliittymällä. Sisältää seuraavat ominaisuudet:</p>
+    <p xml:lang="fa">به کمک این برنامه، با یک رابط کاربریِ آسان، از سایت‌های گوناگون ویدیو بارگیری کنید. این برنامه قابلیت‌های زیر را ارئه می‌دهد:</p>
+    <p xml:lang="eu">Deskargatu bideoak webguneetatik, erabiltzeko erraza den interfaze batekin. Ezaugarri hauek eskaintzen ditu:</p>
+    <p xml:lang="et">Lihtsa kasutajaliidese abil laadi alla veebivideoid. Rakenduse funktsionaalsused:</p>
+    <p xml:lang="es">Descargue vídeos de sitios web con una interfaz fácil de usar. Ofrece las siguientes características:</p>
+    <p xml:lang="el">Λήψη βίντεο από ιστοσελίδες με ένα εύκολο στην χρήση περιβάλλον. Προσφέρει τα ακόλουθα χαρακτηριστικά:</p>
+    <p xml:lang="de">Über eine einfach zu bedienende Oberfläche können Videos von vielen Webseiten heruntergeladen werden. Das Programm bietet:</p>
+    <p xml:lang="cs">Stahujte videa z internetu pomocí jednoduchého rozhraní s následujícími funkcemi:</p>
+    <p xml:lang="ckb">داگرتنی ڤیدیۆ لە ماڵپەڕەکانەوە بە ڕووکارێکی ئاسان بۆ بەکارهێنان. ئەم تایبەتمەندیانەی خوارەوە پێشکەش دەکات:</p>
+    <p xml:lang="ca">Descarrega vídeos des de llocs web amb una interfície fàcil d'usar. Suporta les següents característiques:</p>
+    <p xml:lang="be-Cyrl">Спампоўвайце відэа з вэб-сайтаў з простым у выкарыстанні інтэрфейсам. Прадастаўляе наступныя магчымасці:</p>
+    <p xml:lang="ar">قم بتنزيل مقاطع الفيديو من مواقع الويب بواجهة سهلة الاستخدام تتوفر الميزات التالية:</p>
+    <ul>
+      <li>Convert videos to MP3</li>
+      <li xml:lang="zh-Hant-TW">將影片轉換為 MP3</li>
+      <li xml:lang="zh-Hans-CN">将视频转换为MP3</li>
+      <li xml:lang="uz-Latn">Videoni MP3 ga aylantirish</li>
+      <li xml:lang="uk">Конвертування відео в MP3</li>
+      <li xml:lang="tr">Videoları MP3'e dönüştür</li>
+      <li xml:lang="ta">வீடியோக்களை எம்பி 3 ஆக மாற்றவும்</li>
+      <li xml:lang="sv">Konvertera videoklipp till MP3</li>
+      <li xml:lang="sk">Konvertovanie videí do MP3</li>
+      <li xml:lang="ru">Конвертация видео в MP3</li>
+      <li xml:lang="ro">Convertiți videoclipuri în MP3</li>
+      <li xml:lang="pt-BR">Converta vídeos para MP3</li>
+      <li xml:lang="pt">Converter vídeos para MP3</li>
+      <li xml:lang="pl">Przekonwertuj wideo do MP3</li>
+      <li xml:lang="nl">Converteer video's naar MP3</li>
+      <li xml:lang="nb-NO">Konverter videoer til MP3</li>
+      <li xml:lang="ko">동영상을 MP3 형식으로 변환하기</li>
+      <li xml:lang="ja">動画を MP3 に変換</li>
+      <li xml:lang="it">Converte video in MP3</li>
+      <li xml:lang="id">Konversi video ke MP3</li>
+      <li xml:lang="hu">Videók átalakítása mp3 formátumba</li>
+      <li xml:lang="hr">Pretvaranje videa u MP3 format</li>
+      <li xml:lang="hi">वीडियो को MP3 में बदलें</li>
+      <li xml:lang="he">המרת סרטונים ל-MP3</li>
+      <li xml:lang="fr">Extraire le son en MP3</li>
+      <li xml:lang="fi">Muunna videot MP3-muotoon</li>
+      <li xml:lang="fa">تبدیل ویدیوها به MP3</li>
+      <li xml:lang="eu">Bihurtu bideoak MP3ra</li>
+      <li xml:lang="et">videote heliriba konverteerimine mp3 failiks</li>
+      <li xml:lang="es">Convierte vídeos a MP3</li>
+      <li xml:lang="el">Μετατροπή βίντεο σε MP3</li>
+      <li xml:lang="de">Videos nach MP3 zu konvertieren</li>
+      <li xml:lang="cs">Převod videí do MP3</li>
+      <li xml:lang="ckb">گۆڕینی ڤیدیۆکان بۆ MP3</li>
+      <li xml:lang="ca">Converteix vídeos a MP3</li>
+      <li xml:lang="be-Cyrl">Канвертаваць відэа ў MP3</li>
+      <li xml:lang="ar">التحويل الى ملف صوتي بصيغة MP3</li>
+      <li>Supports password-protected and private videos</li>
+      <li xml:lang="zh-Hant-TW">支援密碼保護和私人影片</li>
+      <li xml:lang="zh-Hans-CN">支持密码保护和私享视频</li>
+      <li xml:lang="uz-Latn">Parol bilan himoyalangan va xususiy videolarni qoʻllab-quvvatlash</li>
+      <li xml:lang="uk">Підтримує захищені паролем і приватні відео</li>
+      <li xml:lang="tr">Parola korumalı ve özel videoları destekler</li>
+      <li xml:lang="ta">கடவுச்சொல் பாதுகாக்கப்பட்ட மற்றும் தனிப்பட்ட வீடியோக்களை ஆதரிக்கிறது</li>
+      <li xml:lang="sv">Stödjer lösenordsskyddade och privata videoklipp</li>
+      <li xml:lang="sk">Podpora zaheslovaných a súkromných videí</li>
+      <li xml:lang="ru">Поддержка видео защищенных паролем и частные</li>
+      <li xml:lang="ro">Suportă videoclipuri private și protejare prin parolă</li>
+      <li xml:lang="pt-BR">Suporte para vídeos privados e protegidos por senha</li>
+      <li xml:lang="pt">Suporte para vídeos privados e protegidos por palavra-passe</li>
+      <li xml:lang="pl">Obsługuje prywatne filmy i te chronione hasłem</li>
+      <li xml:lang="nl">Ondersteunt met wachtwoord beveiligde video's en privé­video's</li>
+      <li xml:lang="nb-NO">Støtter passordbeskyttede og private videoer</li>
+      <li xml:lang="ko">암호가 있거나 비공개된 영상들을 지원합니다</li>
+      <li xml:lang="ja">パスワードで保護された閲覧制限動画のサポート</li>
+      <li xml:lang="it">Supporta video privati e protetti da password</li>
+      <li xml:lang="id">Mendukung video yang dilindungi kata sandi dan video pribadi</li>
+      <li xml:lang="hu">Jelszóval védett és privát videók támogatása</li>
+      <li xml:lang="hr">Podrška za privatna i lozinkom zaštićena videa</li>
+      <li xml:lang="hi">पासवर्ड से सुरक्षित और निजी वीडियो का समर्थन करता है</li>
+      <li xml:lang="he">תמיכה בסרטונים מוגנים עם סיסמה וסרטונים פרטיים</li>
+      <li xml:lang="fr">Prise en charge des vidéos protégées par mot de passe et privées</li>
+      <li xml:lang="fi">Tukee salasanalla suojattuja ja yksityisiä videoita</li>
+      <li xml:lang="fa">پشتیبانی از ویدیوهای گذرواژه‌دار و خصوصی</li>
+      <li xml:lang="eu">Pasahitz bidez babestutako bideoak eta pribatuak onartzen ditu</li>
+      <li xml:lang="et">sobib nii salasõnaga kaitstud kui privaatsete videote allalaadimiseks</li>
+      <li xml:lang="es">Soporta vídeos privados protegidos por contraseña</li>
+      <li xml:lang="el">Υποστηρίζει προστατευόμενα με κωδικό και ιδιωτικά βίντεο</li>
+      <li xml:lang="de">Passwortgeschütze und private Videos herunterzuladen</li>
+      <li xml:lang="cs">Podpora zaheslovaných a soukromých videí</li>
+      <li xml:lang="ckb">پشتگیری لە ڤیدیۆی پارێزراو بە وشەی نهێنی و تایبەت دەکات</li>
+      <li xml:lang="ca">Suporta vídeos protegits per contrasenya i privats</li>
+      <li xml:lang="be-Cyrl">Падтрымлівае абароненыя паролем і прыватныя відэа</li>
+      <li xml:lang="ar">يدعم مقاطع الفيديو الخاصة والمحمية بكلمة مرور</li>
+      <li>Download single videos or whole playlists</li>
+      <li xml:lang="zh-Hant-TW">下載單一影片或整個播放清單</li>
+      <li xml:lang="zh-Hans-CN">下载单个视频或整个播放列表</li>
+      <li xml:lang="uz-Latn">Alohida video va pleylistlarni butunlay yuklab olish</li>
+      <li xml:lang="uk">Завантажуйте окремі відео або цілі списки відтворення</li>
+      <li xml:lang="tr">Tek videoları veya tüm çalma listelerini indirin</li>
+      <li xml:lang="ta">ஒற்றை வீடியோக்கள் அல்லது முழு பிளேலிச்ட்களைப் பதிவிறக்கவும்</li>
+      <li xml:lang="sv">Ladda ner enstaka videoklipp eller hela spelningslistor</li>
+      <li xml:lang="sk">Stiahnutie jedného videa alebo celých playlistov</li>
+      <li xml:lang="ru">Загрузка отдельных видео или плейлиста целиком</li>
+      <li xml:lang="ro">Descărcați videoclipuri individuale sau liste de redare întregi</li>
+      <li xml:lang="pt-BR">Baixar apenas um vídeo ou a playlist inteira</li>
+      <li xml:lang="pt">Transferir um vídeo ou listas de reprodução inteiras</li>
+      <li xml:lang="pl">Pobierz pojedynczy film albo całą listę odtwarzania</li>
+      <li xml:lang="nl">Download losse video's of hele afspeel­lijsten</li>
+      <li xml:lang="nb-NO">Last ned enkeltvideoer eller hele spillelister</li>
+      <li xml:lang="ko">동영상 한개, 또는 재생목록 전체를 다운받을 수 있습니다</li>
+      <li xml:lang="ja">単一の動画または再生リストに含まれる動画のダウンロード</li>
+      <li xml:lang="it">Scarica singoli video o intere playlist</li>
+      <li xml:lang="id">Unduh satu video atau seluruh daftar putar</li>
+      <li xml:lang="hu">Egyes videók vagy teljes lejátszási listák letöltése</li>
+      <li xml:lang="hr">Preuzimanje pojedinačnih videa ili cijelih zbirki</li>
+      <li xml:lang="hi">एकल वीडियो या संपूर्ण प्लेलिस्ट डाउनलोड करें</li>
+      <li xml:lang="he">הורדת סרטונים בודדים או פלייליסט שלם</li>
+      <li xml:lang="fr">Télécharger une simple vidéo ou une liste complète</li>
+      <li xml:lang="fi">Lataa yksittäisiä videoita tai kokonaisia soittolistoja</li>
+      <li xml:lang="fa">بارگیریِ تک ویدیو یا فهرست‌های پخش</li>
+      <li xml:lang="eu">Deskargatu bideoak banan-banan edo erreprodukzio-zerrenda osoak</li>
+      <li xml:lang="et">oskab allalaadida nii üksikuid videoid, kui terveid esitusloendeid</li>
+      <li xml:lang="es">Descarga vídeos individuales o listas de reproducción completas</li>
+      <li xml:lang="el">Λήψη μεμονωμένου βίντεο ή ολόκληρων playlists</li>
+      <li xml:lang="de">Einzelne Videos und ganze Wiedergabelisten herunterzuladen</li>
+      <li xml:lang="cs">Stažení jednoho videa nebo celých playlistů</li>
+      <li xml:lang="ckb">تاکە ڤیدیۆ یان تەواوی پلەی لیستەکان دابەزێنە</li>
+      <li xml:lang="ca">Descarrega vídeos individuals o llistes de reproducció completes</li>
+      <li xml:lang="be-Cyrl">Спампуйце асобныя відэа ці цэлыя спісы прайгравання</li>
+      <li xml:lang="ar">تحميل مقاطع الفيديو الفردية أو قوائم تشغيل بالكامل</li>
+      <li>Automatically selects a video format based on your quality demands</li>
+      <li xml:lang="zh-Hant-TW">根據您的品質需求自動選擇影片格式</li>
+      <li xml:lang="zh-Hans-CN">根据你的质量要求自动选择视频格式</li>
+      <li xml:lang="uz-Latn">Sizning sifat talablaringizga asosan video formatini avtomatik ravishda tanlash</li>
+      <li xml:lang="uk">Автоматично вибирає формат відео на основі ваших вимог до якості</li>
+      <li xml:lang="tr">Kalite taleplerinize göre kendiliğinden video biçimi seçer</li>
+      <li xml:lang="ta">உங்கள் தரமான கோரிக்கைகளின் அடிப்படையில் வீடியோ வடிவமைப்பை தானாகவே தேர்ந்தெடுக்கிறது</li>
+      <li xml:lang="sv">Väljer automatiskt ett videoformat, baserat på dina kvalitetskrav</li>
+      <li xml:lang="sk">Automatický výber formátu videa podľa zvolených požiadaviek na kvalitu</li>
+      <li xml:lang="ru">Автоматический выбор формата видео на основе ваших требований к качеству</li>
+      <li xml:lang="ro">Selectează automat un format video în funcție de cerințele tale de calitate</li>
+      <li xml:lang="pt-BR">Automaticamente seleciona um formato de arquivo baseado nas suas escolhas</li>
+      <li xml:lang="pt">Seleciona automaticamente um formato de vídeo baseado nas suas escolhas de qualidade</li>
+      <li xml:lang="pl">Automatycznie wybiera format wideo na podstawie Twoich wymagań jakościowych</li>
+      <li xml:lang="nl">Bepaalt automatisch het video­formaat op basis van je kwaliteits­instellingen</li>
+      <li xml:lang="nb-NO">Velg videoformat automatisk basert på dine kvalitetsinnstillinger</li>
+      <li xml:lang="ko">당신의 영상 품질 선택에 따라 비디오의 형식을 자동으로 선택합니다</li>
+      <li xml:lang="ja">指定した画質に最適な動画形式を自動で選択</li>
+      <li xml:lang="it">Seleziona automaticamente un formato video in base alla risoluzione preferita</li>
+      <li xml:lang="id">Secara otomatis memilih format video berdasarkan kualitas yg anda pilih</li>
+      <li xml:lang="hu">Minőségi igényeknek megfelelő videoformátum automatikus kiválasztása</li>
+      <li xml:lang="hr">Automatsko biranje videoformata na osnovi tražene kvalitete</li>
+      <li xml:lang="hi">आपकी गुणवत्ता की मांग के आधार पर स्वचालित रूप से एक वीडियो प्रारूप का चयन करता है</li>
+      <li xml:lang="he">בחירה אוטומטית של פורמט הסרטון, לפי דרישות האיכות שלך</li>
+      <li xml:lang="fr">Sélectionner automatiquement la vidéo en fonction de la qualité demandée</li>
+      <li xml:lang="fi">Valitsee tiedostomuodon automaattisesti pohjautuen laatuvaatimuksiisi</li>
+      <li xml:lang="fa">انتخابِ خودکارِ فرمتِ مناسب، با توجه به نیاز شما به یک کیفیت خاص</li>
+      <li xml:lang="eu">Bideo formatu bat automatikoki hautatzen du zure kalitate eskakizunen arabera</li>
+      <li xml:lang="et">valib videovormingu automaatselt vastavalt sinu kvaliteedieelistustele</li>
+      <li xml:lang="es">Selecciona automáticamente un formato de vídeo en función de sus exigencias de calidad</li>
+      <li xml:lang="el">Επιλέγει αυτόματα την μορφή του βίντεο ανάλογα με την επιθυμητή σας ποιότητα</li>
+      <li xml:lang="de">Automatisch das Videoformat auszuwählen, das den eigenen Qualitätsansprüchen entspricht</li>
+      <li xml:lang="cs">Automatický výběr formátu videa podle zvolených požadavků na kvalitu</li>
+      <li xml:lang="ckb">بە شێوەیەکی ئۆتۆماتیکی فۆرماتێکی ڤیدیۆیی هەڵدەبژێرێت بە پشتبەستن بە داواکارییەکانی کوالیتی</li>
+      <li xml:lang="ca">Selecciona automàticament un format de vídeo basat en la vostra resolució preferida</li>
+      <li xml:lang="be-Cyrl">Аўтаматычна выбірае фармат відэа ў залежнасці ад вашых патрабаванняў да якасці</li>
+      <li xml:lang="ar">أختيار تلقائيًا لتنسيق الفيديو بناءً على متطلبات الجودة الخاصة بك</li>
+    </ul>
+    <p>
+      Based on yt-dlp.
+    </p>
+    <p xml:lang="zh-Hant-TW">基於 yt-dlp.</p>
+    <p xml:lang="zh-Hans-CN">基于yt-dlp。</p>
+    <p xml:lang="uz-Latn">yt-dlp da asoslangan.</p>
+    <p xml:lang="uk">На основі yt-dlp.</p>
+    <p xml:lang="tr">yt-dlp temelli.</p>
+    <p xml:lang="ta">YT-DLP ஐ அடிப்படையாகக் கொண்டது.</p>
+    <p xml:lang="sv">Baserat på yt-dlp.</p>
+    <p xml:lang="sk">Založený na yt-dlp.</p>
+    <p xml:lang="ru">Основан на yt-dlp.</p>
+    <p xml:lang="ro">Bazat pe yt-dlp.</p>
+    <p xml:lang="pt-BR">Baseado no yt-dlp.</p>
+    <p xml:lang="pt">Baseado no yt-dlp.</p>
+    <p xml:lang="pl">Oparty na yt-dlp.</p>
+    <p xml:lang="nl">Gebaseerd op yt-dlp</p>
+    <p xml:lang="nb-NO">Basert på yt-dlp.</p>
+    <p xml:lang="ko">yt-dlp를 기반으로 합니다.</p>
+    <p xml:lang="ja">yt-dlp を利用しています。</p>
+    <p xml:lang="it">Basato su yt-dlp.</p>
+    <p xml:lang="id">Berdasarkan yt-dlp.</p>
+    <p xml:lang="hu">A "yt-dlp" program alapján.</p>
+    <p xml:lang="hr">Zasnovano na biblioteci yt-dlp.</p>
+    <p xml:lang="hi">yt-dlp पर आधारित।</p>
+    <p xml:lang="he">מבוסס על yt-dlp.</p>
+    <p xml:lang="fr">Basé sur yt-dlp.</p>
+    <p xml:lang="fi">Perustuu yt-dlp:hen.</p>
+    <p xml:lang="fa">بر پایهٔ برنامهٔ yt-dlp.</p>
+    <p xml:lang="eu">Yt-dlp programan oinarritua.</p>
+    <p xml:lang="et">Rakendus põhineb yt-dlp tarvikul.</p>
+    <p xml:lang="es">Basado en yt-dlp.</p>
+    <p xml:lang="el">Βασισμένο στο yt-dlp.</p>
+    <p xml:lang="de">Basiert auf yt-dlp.</p>
+    <p xml:lang="cs">Založen na yt-dlp.</p>
+    <p xml:lang="ckb">لەسەر بنەمای yt-dlp.</p>
+    <p xml:lang="ca">Basat en yt-dlp.</p>
+    <p xml:lang="be-Cyrl">Заснаваны на yt-dlp.</p>
+    <p xml:lang="ar">مبنى على yt-dlp.</p>
+  </description>
+  <launchable type="desktop-id">com.github.unrud.VideoDownloader.desktop</launchable>
+  <url type="bugtracker">https://github.com/Unrud/video-downloader/issues</url>
+  <url type="homepage">https://github.com/Unrud/video-downloader</url>
+  <url type="vcs-browser">https://github.com/Unrud/video-downloader</url>
+  <url type="translate">https://hosted.weblate.org/engage/video-downloader/</url>
+  <developer_name translate="no">Unrud</developer_name>
+  <developer id="io.github.unrud">
+    <name translate="no">Unrud</name>
+  </developer>
+  <branding>
+    <color type="primary" scheme_preference="light">#ffbe6f</color>
+    <color type="primary" scheme_preference="dark">#81111e</color>
+  </branding>
+  <update_contact>unrud_AT_outlook.com</update_contact>
+  <translation type="gettext">video-downloader</translation>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/Unrud/video-downloader/v0.12.26/screenshots/1.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Unrud/video-downloader/v0.12.26/screenshots/2.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Unrud/video-downloader/v0.12.26/screenshots/3.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1" />
+<releases>
+  <release version="0.12.26" date="2025-05-21">
+    <description>
+      <ul>
+        <li>Fix Chinese translation not working</li>
+        <li>Update Chinese translation</li>
+        <li>Update German translation</li>
+        <li>Update Norwegian translation</li>
+        <li>Update Portuguese translation</li>
+        <li>Update Swedish translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.25" date="2025-04-26">
+    <description>
+      <ul>
+        <li>Update Arabic translation</li>
+        <li>Update Greek translation</li>
+        <li>Update Portuguese (Brazil) translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.24" date="2025-04-02">
+    <description>
+      <ul>
+        <li>Add Arabic translation</li>
+        <li>Update Catalan translation</li>
+        <li>Update Uzbek translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.23" date="2025-03-24">
+    <description>
+      <ul>
+        <li>Add Tamil translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.22" date="2025-01-13">
+    <description>
+      <ul>
+        <li>Update Indonesian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.21" date="2024-12-26">
+    <description>
+      <ul>
+        <li>Update Catalan translation</li>
+        <li>Only check file extension when mode is "audio"</li>
+        <li>Limit ID length</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.20" date="2024-11-30">
+    <description>
+      <ul>
+        <li>Add Basque translation</li>
+        <li>Add Portuguese (Brazil) translation</li>
+        <li>Fix download not starting in rare circumstances</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.19" date="2024-11-17">
+    <description>
+      <ul>
+        <li>Update Polish translation</li>
+        <li>Update Romanian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.18" date="2024-08-30">
+    <description>
+      <ul>
+        <li>Update Belarusian translation</li>
+        <li>Update Chinese translation</li>
+        <li>Update Czech translation</li>
+        <li>Update Hebrew translation</li>
+        <li>Update Portuguese translation</li>
+        <li>Update Portuguese translation</li>
+        <li>Update Ukrainian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.17" date="2024-07-17">
+    <description>
+      <ul>
+        <li>Add Greek translation</li>
+        <li>Add Polish translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.16" date="2024-07-08">
+    <description>
+      <ul>
+        <li>Limit status text update rate</li>
+        <li>Add Estonian translation</li>
+        <li>Update French translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.15" date="2024-06-23">
+    <description>
+      <ul>
+        <li>Add Finnish translation</li>
+        <li>Update Dutch translation</li>
+        <li>Update Italian translation</li>
+        <li>Update Russian translation</li>
+        <li>Update Slovak translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.14" date="2024-06-08">
+    <description>
+      <ul>
+        <li>Update Croatian translation</li>
+        <li>Update Czech translation</li>
+        <li>Update Dutch translation</li>
+        <li>Update Hindi translation</li>
+        <li>Update Hungarian translation</li>
+        <li>Update Japanese translation</li>
+        <li>Update Spanish translation</li>
+        <li>Update Swedish translation</li>
+        <li>Update Turkish translation</li>
+        <li>Update Ukrainian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.13" date="2024-05-27">
+    <description>
+      <ul>
+        <li>Update Appdata</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.12" date="2024-03-31">
+    <description>
+      <ul>
+        <li>Workaround for xdg-desktop-portal bug that causes FileNotFoundError</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.11" date="2024-03-09">
+    <description>
+      <ul>
+        <li>Add Hindi translation</li>
+        <li>Update Uzbek translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.10" date="2023-11-08">
+    <description>
+      <ul>
+        <li>Add Kurdish translation</li>
+        <li>Display of downloaded titles on the success page and in the notification</li>
+        <li>Improved readability of links in the details view in dark mode</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.9" date="2023-08-18">
+    <description>
+      <ul>
+        <li>Skip missing thumbnails and subtitles</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.8" date="2023-08-16">
+    <description>
+      <ul>
+        <li>Update Slovak translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.7" date="2023-07-28">
+    <description>
+      <ul>
+        <li>Update Persian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.6" date="2023-07-17">
+    <description>
+      <ul>
+        <li>Update Czech translation</li>
+        <li>Add Spanish translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.5" date="2023-06-25">
+    <description>
+      <ul>
+        <li>Update Ukrainian translation</li>
+        <li>Add Chinese (Simplified) translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.4" date="2023-05-26">
+    <description>
+      <ul>
+        <li>Update Indonesian translation</li>
+        <li>Add Chinese (Traditional) translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.3" date="2023-05-08">
+    <description>
+      <ul>
+        <li>Add Romanian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.2" date="2023-04-25">
+    <description>
+      <ul>
+        <li>Fix display state of "Prefer MPEG format" switch after startup</li>
+        <li>Add Korean translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.1" date="2023-04-10">
+    <description>
+      <ul>
+        <li>Add Hebrew translation</li>
+        <li>Update Catalan translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.12.0" date="2023-03-29">
+    <description>
+      <ul>
+        <li>Show filenames when download is finished</li>
+        <li>Fix open download location without OpenURI portal</li>
+        <li>Add Indonesian translation</li>
+        <li>Update Croatian translation</li>
+        <li>Update Czech translation</li>
+        <li>Update Italian translation</li>
+        <li>Update Japanese translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.11.2" date="2023-03-21">
+    <description>
+      <ul>
+        <li>Add Belarusian translation</li>
+        <li>Update Dutch translation</li>
+        <li>Update Hungarian translation</li>
+        <li>Update Portuguese translation</li>
+        <li>Update Russian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.11.1" date="2023-03-08">
+    <description>
+      <ul>
+        <li>Update German translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.11.0" date="2023-03-04">
+    <description>
+      <ul>
+        <li>Add option to change download folder</li>
+        <li>Fix opening download location when file deleted</li>
+        <li>Add Norwegian translation</li>
+        <li>Add Ukrainian translation</li>
+        <li>Update French translation</li>
+        <li>Update Italian translation</li>
+        <li>Update Spanish translation</li>
+        <li>Update Swedish translation</li>
+        <li>Update Turkish translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.13" date="2023-01-09">
+    <description>
+      <ul>
+        <li>Workaround for focusing the URL input field at program startup</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.12" date="2022-12-01">
+    <description>
+      <ul>
+        <li>Update French translation</li>
+        <li>Update Italian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.11" date="2022-11-27">
+    <description>
+      <ul>
+        <li>Skip unavailable videos</li>
+        <li>Add switch to prefer MPEG format</li>
+        <li>Add tooltips</li>
+        <li>Add navigation shortcuts</li>
+        <li>Update Turkish translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.10" date="2022-10-23">
+    <description>
+      <ul>
+        <li>Improve about dialog</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.9" date="2022-10-15">
+    <description>
+      <ul>
+        <li>Update translations</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.8" date="2022-10-13">
+    <description>
+      <ul>
+        <li>Show library versions and environment in about dialog</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.7" date="2022-09-30">
+    <description>
+      <ul>
+        <li>Fix display activity during MP3 conversion</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.6" date="2022-09-30">
+    <description>
+      <ul>
+        <li>Update Hungarian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.5" date="2022-09-23">
+    <description>
+      <ul>
+        <li>Use OpenURI portal</li>
+        <li>Redesign start page</li>
+        <li>Update French translation</li>
+        <li>Update German translation</li>
+        <li>Update Italian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.4" date="2022-09-18">
+    <description>
+      <ul>
+        <li>Add keyboard shortcuts</li>
+        <li>Improve keyboard navigation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.3" date="2022-09-05">
+    <description>
+      <ul>
+        <li>New start page layout</li>
+        <li>Fix memory leaks</li>
+        <li>Remove dark/light switcher</li>
+        <li>Remove metadata migration</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.2" date="2022-08-23">
+    <description>
+      <ul>
+        <li>Fix dialog cancel button</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.1" date="2022-08-21">
+    <description>
+      <ul>
+        <li>Remove quotation marks in URL input field when opening a new window</li>
+        <li>Update French translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.10.0" date="2022-08-19">
+    <description>
+      <ul>
+        <li>Switch to GTK 4</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.10" date="2022-08-17">
+    <description>
+      <ul>
+        <li>Set fixed height for thumbnail</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.9" date="2022-07-14">
+    <description>
+      <ul>
+        <li>Trim whitespace of shortened file names</li>
+        <li>Fix dialog windows blocking all instances</li>
+        <li>Apply settings immediately</li>
+        <li>Remove file-based locking</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.8" date="2022-06-22">
+    <description>
+      <ul>
+        <li>Update Turkish translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.7" date="2022-05-11">
+    <description>
+      <ul>
+        <li>Add support for freedesktop color-scheme preference</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.6" date="2022-02-02">
+    <description>
+      <ul>
+        <li>Add Russian translation</li>
+        <li>Add Uzbek translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.5" date="2022-01-21">
+    <description>
+      <ul>
+        <li>Update Spanish translation</li>
+        <li>Set input purpose of entry widgets</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.4" date="2021-10-24">
+    <description>
+      <ul>
+        <li>Fix subtitles containing multiple consecutive captions with leading spaces</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.3" date="2021-10-24">
+    <description>
+      <ul>
+        <li>Select automatic subtitles based on locale settings</li>
+        <li>Add support for translated subtitles</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.2" date="2021-10-22">
+    <description>
+      <ul>
+        <li>Minor improvements</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.1" date="2021-10-19">
+    <description>
+      <ul>
+        <li>Fix playlist download</li>
+        <li>Fix subtitles containing captions with leading spaces</li>
+        <li>Add automatic-subtitles setting</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.9.0" date="2021-10-16">
+    <description>
+      <ul>
+        <li>Switch from youtube-dl to yt-dlp</li>
+        <li>Download subtitles only once</li>
+        <li>Don't download subtitles and thumbnail while discovering playlists</li>
+        <li>Save info json and thumbnail in *.part directory</li>
+        <li>Improve prefer-mpeg setting</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.10" date="2021-09-28">
+    <description>
+      <ul>
+        <li>Add Catalan translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.9" date="2021-09-27">
+    <description>
+      <ul>
+        <li>Fix tests for Python&lt;3.9</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.8" date="2021-09-27">
+    <description>
+      <ul>
+        <li>Fix tests</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.7" date="2021-09-26">
+    <description>
+      <ul>
+        <li>Update Croatian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.6" date="2021-08-25">
+    <description>
+      <ul>
+        <li>Update Czech translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.5" date="2021-07-31">
+    <description>
+      <ul>
+        <li>Improve detection of authentication requests</li>
+        <li>Fix download error when video id is too long</li>
+        <li>Fix reporting of FFMPEG error message</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.4" date="2021-07-14">
+    <description>
+      <ul>
+        <li>Add Turkish translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.3" date="2021-05-15">
+    <description>
+      <ul>
+        <li>Improve compatibility of notifications with some desktop environments</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.2" date="2021-05-01">
+    <description>
+      <ul>
+        <li>Fix minor bug which could cause downloads to fail under rare circumstances</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.1" date="2021-04-30">
+    <description>
+      <ul>
+        <li>Update Slovak translation</li>
+        <li>Fix cancelling when external downloader is used by youtube-dl</li>
+        <li>Fix warning when closing window while download is in progress</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.8.0" date="2021-04-18">
+    <description>
+      <ul>
+        <li>Show notification when download is finished</li>
+        <li>Add "New Window" to menu</li>
+        <li>Update Hungarian translation</li>
+        <li>Run single instance with multiple windows</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.7.5" date="2021-04-07">
+    <description>
+      <ul>
+        <li>Update Dutch translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.7.4" date="2021-03-31">
+    <description>
+      <ul>
+        <li>Improve UI</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.7.3" date="2021-03-30">
+    <description>
+      <ul>
+        <li>Update Croatian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.7.2" date="2021-03-29">
+    <description>
+      <ul>
+        <li>Add Croatian translation</li>
+        <li>Exclude release notes from translations</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.7.1" date="2021-02-08">
+    <description>
+      <ul>
+        <li>Add Czech translation</li>
+        <li>Update Italian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.7.0" date="2021-02-05">
+    <description>
+      <ul>
+        <li>Redesign finish and error page</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.6.8" date="2021-01-21">
+    <description>
+      <ul>
+        <li>Don't save video description</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.6.7" date="2021-01-16">
+    <description>
+      <ul>
+        <li>Update Dutch translation</li>
+        <li>Add shortcut for menu</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.6.6" date="2021-01-08">
+    <description>
+      <ul>
+        <li>Implement dark mode switcher</li>
+        <li>Add Portuguese translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.6.5" date="2021-01-04">
+    <description>
+      <ul>
+        <li>Add Swedish translation</li>
+        <li>Update Japanese translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.6.4" date="2020-12-27">
+    <description>
+      <ul>
+        <li>Update italian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.6.3" date="2020-12-16">
+    <description>
+      <ul>
+        <li>Use adaptive layout</li>
+        <li>Add about dialog</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.6.2" date="2020-12-12">
+    <description>
+      <ul>
+        <li>youtube-dl is back</li>
+        <li>Update dutch translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.6.1" date="2020-10-25">
+    <description>
+      <ul>
+        <li>Add slovak translation</li>
+        <li>Enable farsi/persian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.6.0" date="2020-10-24">
+    <description>
+      <ul>
+        <li>Display unexpected errors</li>
+        <li>Add farsi/persian translation</li>
+        <li>Update hungarian translation</li>
+        <li>Update italian translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.5.9" date="2020-10-21">
+    <description>
+      <ul>
+        <li>Embed metadata</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.5.8" date="2020-10-03">
+    <description>
+      <ul>
+        <li>Add hungarian translation</li>
+        <li>Allow download to filesystem without xattr support</li>
+        <li>Improve error handling</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.5.7" date="2020-09-20">
+    <description>
+      <ul>
+        <li>Show activity while converting audio to MP3</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.5.6" date="2020-09-19">
+    <description>
+      <ul>
+        <li>Skip unsupported subtitles preventing download failure</li>
+        <li>Improve format selection</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.5.5" date="2020-09-06">
+    <description>
+      <ul>
+        <li>Ignore unsupported locale error</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.5.4" date="2020-09-03">
+    <description>
+      <ul>
+        <li>Add dutch translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.5.3" date="2020-08-31">
+    <description>
+      <ul>
+        <li>New logo (by @bertob)</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.5.2" date="2020-08-31">
+    <description>
+      <ul>
+        <li>Embed subtitles in videos</li>
+        <li>Fix download of incompatible audio and video formats</li>
+        <li>Kill remaining subprocesses of youtube-dl when cancelling downloads and exiting program</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.4.1" date="2020-08-26">
+    <description>
+      <ul>
+        <li>New logo</li>
+        <li>Add symbolic icon</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.4.0" date="2020-08-15">
+    <description>
+      <ul>
+        <li>Save downloads as TITLE.EXT (instead of TITLE-ID-FORMAT.EXT)</li>
+        <li>Store all partial files for a download in a folder named TITLE.part</li>
+        <li>Skip audio files that are already downloaded</li>
+        <li>Polish the GUI (by @Kekun)</li>
+        <li>Display errors accessing the download folder in the GUI</li>
+        <li>Use file-based locking to prevent multiple instances breaking downloads by writing to the same partial files</li>
+        <li>Cleanup temporary files of cancelled downloads</li>
+        <li>Remove ImageMagick dependency</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.3.3" date="2020-08-11">
+    <description>
+      <ul>
+        <li>New logo</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.3.2" date="2020-07-23">
+    <description>
+      <ul>
+        <li>Fix zero division error causing some downloads to fail</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.3.1" date="2020-07-06">
+    <description>
+      <ul>
+        <li>Retry downloads up to 10 times before giving up</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.3.0" date="2020-06-20">
+    <description>
+      <ul>
+        <li>Limit title length to 150 characters in file names</li>
+        <li>Fix bugs with thumbnails in unsupported formats</li>
+        <li>Limit size of thumbnails to 1024x1024 pixel</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.2.10" date="2020-06-14">
+    <description>
+      <ul>
+        <li>Add Japanese translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.2.9" date="2020-05-16">
+    <description>
+      <ul>
+        <li>Add French translation</li>
+        <li>Add action to open new window (Middle-click in Gnome Shell)</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.2.8" date="2020-05-03">
+    <description>
+      <ul>
+        <li>Allow skipping videos that require authentication</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.2.7" date="2020-05-02">
+    <description>
+      <ul>
+        <li>Fix detection of private videos</li>
+        <li>Add --url=URL commandline argument</li>
+        <li>Add Italian and Spanish translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.2.6" date="2020-04-29">
+    <description>
+      <ul>
+        <li>Show downloaded file in file manager</li>
+        <li>Add German translation</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.2.5" date="2020-02-18">
+    <description>
+      <p>Fix format selection for extractors that provide either video width or height.</p>
+    </description>
+  </release>
+  <release version="0.2.4" date="2020-02-11">
+    <description>
+      <ul>
+        <li>Save thumbnail in audio files</li>
+        <li>Save metadata in extended attributes</li>
+        <li>Snap/Flatpak: Remove support for RTMP</li>
+        <li>Snap: Remove video-downloader.youtube-dl</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.2.3" date="2020-01-14">
+    <description>
+      <p>Stop downloader in case of error.</p>
+    </description>
+  </release>
+  <release version="0.2.2" date="2020-01-11">
+    <description>
+      <ul>
+        <li>Allow multiple instances</li>
+        <li>Add description to authentication requests</li>
+        <li>Add format id to filenames</li>
+        <li>Fix download of files bigger than 4 GiB</li>
+      </ul>
+    </description>
+  </release>
+  <release version="0.2.1" date="2020-01-04">
+    <description>
+      <p>Fix link to download folder.</p>
+    </description>
+  </release>
+  <release version="0.2.0" date="2020-01-03">
+    <description>
+      <p>Remember last settings and switch to GTK.</p>
+    </description>
+  </release>
+  <release version="0.1.8" date="2019-12-25">
+    <description>
+      <p>Adjust menu colors to theme.</p>
+    </description>
+  </release>
+  <release version="0.1.7" date="2019-11-10">
+    <description>
+      <p>Fix crash with non-integer X DPI.</p>
+    </description>
+  </release>
+  <release version="0.1.6" date="2019-10-11">
+    <description>
+      <p>Move AppData to metainfo.</p>
+    </description>
+  </release>
+  <release version="0.1.5" date="2019-08-29">
+    <description>
+      <p>Download all videos in playlist.</p>
+    </description>
+  </release>
+  <release version="0.1.4" date="2019-08-15">
+    <description>
+      <p>Set window icon.</p>
+    </description>
+  </release>
+  <release version="0.1.3" date="2019-06-11">
+    <description>
+      <p>Make window resizeable and fix font sizes.</p>
+    </description>
+  </release>
+  <release version="0.1.2" date="2019-06-10">
+    <description>
+      <p>Stop progress bar jumping around.</p>
+    </description>
+  </release>
+  <release version="0.1.1" date="2019-06-08">
+    <description>
+      <p>Support videos with emoticons in the title.</p>
+    </description>
+  </release>
+  <release version="0.1.0" date="2019-06-06">
+    <description>
+      <p>Initial release.</p>
+    </description>
+  </release>
+</releases></component>
